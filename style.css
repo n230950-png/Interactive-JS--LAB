@@ -6,6 +6,7 @@
     scroll-behavior: smooth;
 }
 
+
 body {
     background: #f4f7fb;
     color: #263238;
@@ -233,3 +234,7 @@ footer {
         font-size: 25px;
     }
 }
+ /* #home { position: relative; min-height: 350px; } 
+ #particles-js { position: absolute; inset: 0; z-index: 0; } 
+ #home > *:not(#particles-js) { position: relative; z-index: 1; }   */
+#typewriter-text { color: #0f9d8a; }

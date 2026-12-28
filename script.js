@@ -550,28 +550,28 @@ document.addEventListener("cartUpdated", function(event) {
 // Initial Cart Display
 updateCart();
 
- Typewriter.js
+// // Typewriter.js
 new Typewriter("#typewriter-text", { loop: true, delay: 60, deleteSpeed: 30 })
   .typeString("Welcome to RGUKT Canteen!").pauseFor(1500).deleteAll()
   .typeString("Order Your Favourite Food!").pauseFor(1500).deleteAll()
   .typeString("Fresh Food, Happy Campus!").pauseFor(1500).deleteAll()
   .start();
 
-// Particles.js
-// particlesJS("particles-js", {
-//   particles: {
-//     number: { value: 60 },
-//     color: { value: "#0f9d8a" },
-//     line_linked: { color: "#0f9d8a" },
-//     move: { speed: 2 }
-//   },
-//   interactivity: {
-//     events: {
-//       onhover: { enable: true, mode: "grab" },
-//       onclick: { enable: true, mode: "push" }
-//     }
-//   }
-// });
+Particles.js
+ particlesJS("particles-js", {
+   particles: {
+    number: { value: 60 },
+    color: { value: "#0f9d8a" },
+    line_linked: { color: "#0f9d8a" },
+    move: { speed: 2 }
+   },
+  interactivity: {
+     events:{
+        onhover: { enable: true, mode: "grab" },
+         onclick: { enable: true, mode: "push" }
+        }
+       }
+       });
 
   
 

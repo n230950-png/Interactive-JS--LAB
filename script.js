@@ -573,9 +573,7 @@ Particles.js
        }
        });
 
-  
-
-//  // Vanilla Tilt.js
-//  VanillaTilt.init(document.querySelectorAll(".food-card"), {
-//    max: 12, speed: 400, scale: 1.04, glare: true, "max-glare": 0.25
-//  });
+    // Vanilla Tilt.js
+  VanillaTilt.init(document.querySelectorAll(".food-card"), {
+   max: 12, speed: 400, scale: 1.04, glare: true, "max-glare": 0.25
+  });
